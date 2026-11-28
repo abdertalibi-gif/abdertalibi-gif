@@ -38,9 +38,6 @@ I'm passionate about transforming ideas into intelligent technological solutions
 - 💻 Developing software applications and practical projects.
 - 🚀 Always learning, building, and experimenting.
 
-> "Turning data into intelligence, and ideas into reality."
-
----
 
 ## 🎓 Education & Academic Journey
 
